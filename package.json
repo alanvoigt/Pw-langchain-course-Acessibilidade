@@ -1,0 +1,29 @@
+{
+  "name": "pw-langchain-course",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:accessibility": "playwright test tests/accessibility",
+    "pw:install": "playwright install --with-deps",
+    "example:accessibility": "tsx examples/accessibility-example.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.2.3",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@axe-core/playwright": "^4.10.0",
+    "@langchain/google-genai": "^2.1.21",
+    "axe-core": "^4.10.0",
+    "dotenv": "^17.3.1",
+    "langchain": "^1.2.24",
+    "zod": "^4.3.6"
+  }
+}
